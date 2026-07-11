@@ -61,12 +61,6 @@ min_time = 500
 style = "bold peach"
 format = "[⏱ $duration]($style) "
 
-[time]
-disabled = false
-time_format = "%H:%M"
-style = "dimmed subtext"
-format = "🕐 [$time]($style)"
-
 [fill]
 symbol = " "
 
