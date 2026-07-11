@@ -1,0 +1,74 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+palette = "macchiato"
+
+format = """
+$directory$git_branch$git_status$container$python$nodejs$fill$cmd_duration$time
+$character
+"""
+
+add_newline = true
+
+[palettes.macchiato]
+blue    = "#8aadf4"
+mauve   = "#c6a0f6"
+red     = "#ed8796"
+peach   = "#f5a97f"
+yellow  = "#eed49f"
+green   = "#a6da95"
+teal    = "#8bd5ca"
+subtext = "#a5adcb"
+
+[character]
+success_symbol = "[➜](bold green)"
+error_symbol = "[✗](bold red)"
+
+[directory]
+truncation_length = 3
+truncate_to_repo = true
+style = "bold blue"
+home_symbol = "~"
+
+[git_branch]
+symbol = "🌿 "
+style = "bold mauve"
+
+[git_status]
+style = "bold red"
+ahead = "⇡${count}"
+behind = "⇣${count}"
+diverged = "⇕⇡${ahead_count}⇣${behind_count}"
+modified = "!${count}"
+staged = "+${count}"
+untracked = "?${count}"
+deleted = "✘${count}"
+
+[container]
+symbol = "🐳"
+style = "bold teal"
+format = "[$symbol container]($style) "
+
+[python]
+symbol = "🐍 "
+style = "bold yellow"
+
+[nodejs]
+symbol = "⬢ "
+style = "bold green"
+
+[cmd_duration]
+min_time = 500
+style = "bold peach"
+format = "[⏱ $duration]($style) "
+
+[time]
+disabled = false
+time_format = "%H:%M"
+style = "dimmed subtext"
+format = "🕐 [$time]($style)"
+
+[fill]
+symbol = " "
+
+[package]
+disabled = true
