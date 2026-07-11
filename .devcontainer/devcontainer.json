@@ -4,6 +4,9 @@
   "features": {
     "ghcr.io/devcontainers/features/git:1": {}
   },
+  "mounts": [
+    "source=${localEnv:HOME}/.ssh,target=/home/vscode/.ssh,type=bind,readonly"
+  ],
   "postCreateCommand": "curl -LsSf https://astral.sh/uv/install.sh | sh && export PATH=\"$HOME/.local/bin:$PATH\" && uv sync && curl -sS https://starship.rs/install.sh | sh -s -- --yes && echo 'eval \"$(starship init bash)\"' >> ~/.bashrc",
   "customizations": {
     "vscode": {
