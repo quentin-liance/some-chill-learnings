@@ -56,11 +56,6 @@ style = "bold yellow"
 symbol = "⬢ "
 style = "bold green"
 
-[cmd_duration]
-min_time = 500
-style = "bold peach"
-format = "[⏱ $duration]($style) "
-
 [fill]
 symbol = " "
 
