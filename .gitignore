@@ -4,6 +4,7 @@
 *.pkl
 
 # Données volumineuses
+data/
 
 # Environnements Python
 .venv/
@@ -17,3 +18,5 @@ uv.lock
 
 # Claude
 .claude/
+
+# Data
