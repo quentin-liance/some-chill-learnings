@@ -7,7 +7,7 @@
   "mounts": [
     "source=${localEnv:HOME}/.ssh,target=/root/.ssh,type=bind,readonly"
   ],
-  "postCreateCommand": "apt-get update && apt-get install -y --no-install-recommends curl ca-certificates && rm -rf /var/lib/apt/lists/* && curl -LsSf https://astral.sh/uv/install.sh | sh && export PATH=\"$HOME/.local/bin:$PATH\" && uv sync && curl -sS https://starship.rs/install.sh | sh -s -- --yes && echo 'eval \"$(starship init bash)\"' >> ~/.bashrc",
+  "postCreateCommand": "apt-get update && apt-get install -y --no-install-recommends curl ca-certificates && rm -rf /var/lib/apt/lists/* && curl -LsSf https://astral.sh/uv/install.sh | sh && export PATH=\"$HOME/.local/bin:$PATH\" && uv sync && curl -sS https://starship.rs/install.sh | sh -s -- --yes && echo 'source ${containerWorkspaceFolder}/.venv/bin/activate' >> ~/.bashrc && echo 'eval \"$(starship init bash)\"' >> ~/.bashrc",
   "customizations": {
     "vscode": {
       "extensions": [
@@ -16,12 +16,8 @@
         "ms-toolsai.jupyter",
         "PKief.material-icon-theme",
         "eamodio.gitlens",
-        "oderwat.indent-rainbow",
-        "sdras.night-owl"
+        "oderwat.indent-rainbow"
       ],
-      "settings": {
-        "workbench.colorTheme": "Night Owl Light (No Italics)"
-      }
     }
   },
   "remoteEnv": {
