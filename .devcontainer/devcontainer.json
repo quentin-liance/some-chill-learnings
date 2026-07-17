@@ -20,7 +20,7 @@
         "monokai.theme-monokai-pro-vscode"
       ],
       "settings": {
-        "workbench.colorTheme": "Monokai Pro"
+        "workbench.colorTheme": "Monokai Pro Light (Filter Sun)"
       }
     }
   },
