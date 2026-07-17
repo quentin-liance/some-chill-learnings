@@ -17,10 +17,10 @@
         "PKief.material-icon-theme",
         "eamodio.gitlens",
         "oderwat.indent-rainbow",
-        "monokai.theme-monokai-pro-vscode"
+        "sam-the-programmer.jupyter-theme"
       ],
       "settings": {
-        "workbench.colorTheme": "Monokai Pro Light (Filter Sun)"
+        "workbench.colorTheme": "Jupyter Theme"
       }
     }
   },
