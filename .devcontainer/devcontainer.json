@@ -17,10 +17,10 @@
         "PKief.material-icon-theme",
         "eamodio.gitlens",
         "oderwat.indent-rainbow",
-        "sam-the-programmer.jupyter-theme"
+        "sdras.night-owl"
       ],
       "settings": {
-        "workbench.colorTheme": "Jupyter Theme"
+        "workbench.colorTheme": "Night Owl Light (No Italics)"
       }
     }
   },
