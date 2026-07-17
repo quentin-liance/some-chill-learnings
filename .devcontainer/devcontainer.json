@@ -5,9 +5,9 @@
     "ghcr.io/devcontainers/features/git:1": {}
   },
   "mounts": [
-    "source=${localEnv:HOME}/.ssh,target=/root/.ssh,type=bind,readonly"
+    "source=${localEnv:HOME}/.ssh,target=/tmp/host-ssh,type=bind,readonly"
   ],
-  "postCreateCommand": "apt-get update && apt-get install -y --no-install-recommends curl ca-certificates openssh-client && rm -rf /var/lib/apt/lists/* && curl -LsSf https://astral.sh/uv/install.sh | sh && export PATH=\"$HOME/.local/bin:$PATH\" && uv sync && curl -sS https://starship.rs/install.sh | sh -s -- --yes && echo 'source ${containerWorkspaceFolder}/.venv/bin/activate' >> ~/.bashrc && echo 'eval \"$(starship init bash)\"' >> ~/.bashrc",
+  "postCreateCommand": "apt-get update && apt-get install -y --no-install-recommends curl ca-certificates openssh-client && rm -rf /var/lib/apt/lists/* && mkdir -p ~/.ssh && cp -r /tmp/host-ssh/. ~/.ssh/ && chown -R root:root ~/.ssh && chmod 700 ~/.ssh && find ~/.ssh -type f -exec chmod 600 {} \\; && curl -LsSf https://astral.sh/uv/install.sh | sh && export PATH=\"$HOME/.local/bin:$PATH\" && uv sync && curl -sS https://starship.rs/install.sh | sh -s -- --yes && echo 'source ${containerWorkspaceFolder}/.venv/bin/activate' >> ~/.bashrc && echo 'eval \"$(starship init bash)\"' >> ~/.bashrc",
   "customizations": {
     "vscode": {
       "extensions": [
