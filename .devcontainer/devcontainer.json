@@ -16,8 +16,12 @@
         "ms-toolsai.jupyter",
         "PKief.material-icon-theme",
         "eamodio.gitlens",
-        "oderwat.indent-rainbow"
-      ]
+        "oderwat.indent-rainbow",
+        "monokai.theme-monokai-pro-vscode"
+      ],
+      "settings": {
+        "workbench.colorTheme": "Monokai Pro"
+      }
     }
   },
   "remoteEnv": {
