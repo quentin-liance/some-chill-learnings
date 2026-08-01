@@ -16,7 +16,8 @@
         "ms-toolsai.jupyter",
         "PKief.material-icon-theme",
         "eamodio.gitlens",
-        "oderwat.indent-rainbow"
+        "oderwat.indent-rainbow",
+        "tomoki1207.pdf"
       ]
     }
   },
